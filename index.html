@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Frame Odyssey — Potencia tu tecnología</title>
+  <meta name="description" content="Mantenimiento, optimización y ensamble de PCs y laptops. Reparación, pruebas RTX y diagnóstico honesto en Santo Domingo." />
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__wrap">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Frame Odyssey Logo" class="brand__logo">
+        <div>
+          <h1 class="brand__title">Frame Odyssey</h1>
+          <p class="brand__tag">Potencia tu tecnología, optimiza tu futuro</p>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#productos">Productos</a>
+        <a href="#reparacion">Reparación</a>
+        <a href="#demo">Demo JS</a>
+        <a href="#contacto" class="btn btn--sm">Contacto</a>
+        <select id="currencySel" aria-label="Moneda">
+          <option value="DOP" selected>DOP RD$</option>
+          <option value="USD">USD $</option>
+        </select>
+      </nav>
+      <button id="btnToggleTheme" class="btn btn--ghost" title="Cambiar tema">Tema</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="container hero__wrap">
+      <div class="hero__text">
+        <h2>Rendimiento real. Soporte honesto.</h2>
+        <p>Mantenimiento, optimización y ensamble de PCs/Laptops. Pruebas RTX y asesoría para sacar cada FPS a tu equipo.</p>
+        <div class="hero__cta">
+          <a href="#servicios" class="btn">Ver servicios</a>
+          <button id="btnAlerta" class="btn btn--outline">Probar alerta JS</button>
+        </div>
+      </div>
+      <div class="hero__card accent-card" id="accentCard">
+        <h3>Estado del sistema</h3>
+        <p>Temperatura, drivers y estabilidad: lo medimos — no adivinamos.</p>
+        <small>Tip: usa el botón “Cambiar estilo” en la sección Demo.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="section">
+    <div class="container">
+      <h2 class="section__title">Servicios</h2>
+      <div class="grid grid--3">
+        <article class="card">
+          <h3>Mantenimiento Pro</h3>
+          <p>Limpieza profunda, pasta térmica premium y diagnóstico completo.</p>
+        </article>
+        <article class="card">
+          <h3>Optimización &amp; Bench</h3>
+          <p>Drivers, perfiles, undervolt seguro y pruebas RTX para validar mejoras.</p>
+        </article>
+        <article class="card">
+          <h3>Ensamble &amp; Upgrade</h3>
+          <p>Selección de componentes con foco en rendimiento y temperatura.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section id="productos" class="section">
+    <div class="container">
+      <h2 class="section__title">Productos</h2>
+      <p class="section__subtitle">Elige tu producto. Si te interesa, haz clic y te mostramos los contactos.</p>
+
+      <div class="filter-group" id="productFilters">
+        <input id="q" class="filter-input" type="search" placeholder="Buscar (ej. Lenovo, 16 GB)" />
+        <button id="btnFilter" class="filter-button" aria-expanded="false" aria-controls="filterPanel" title="Filtros">⚙️</button>
+        <div id="filterPanel" class="filter-panel hidden" role="dialog" aria-label="Filtros de productos">
+          <label>Marca
+            <select id="brand">
+              <option value="">Todas las marcas</option>
+              <option>Lenovo</option>
+              <option>Dell</option>
+              <option>Acer</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div id="productGrid" class="grid grid--3"></div>
+    </div>
+  </section>
+
+  <!-- REPARACIÓN -->
+  <section id="reparacion" class="section highlight">
+    <div class="container repair__wrap">
+      <div class="repair__text">
+        <h2 class="section__title">¿Buscas reparar tus equipos?</h2>
+        <p class="section__subtitle">Diagnóstico honesto, mantenimiento profesional y mejoras reales.</p>
+        <button id="btnRepararSi" class="btn btn--lg">Contáctanos</button>
+      </div>
+
+      <div id="repairReveal" class="repair__reveal hidden" aria-hidden="true">
+        <h3>Contáctanos</h3>
+        <div class="social-links">
+          <a id="repairWA" class="btn btn--wa" target="_blank" rel="noopener"><img src="assets/whatsapp.png" class="icon-wa" alt="WhatsApp"> <span class="wa-text">WhatsApp</span></a>
+          <a href="https://www.instagram.com/frameodysseyofficial" target="_blank" rel="noopener" class="btn btn--social"><img src="assets/instagram.png" class="icon-wa" alt="Instagram"> Instagram</a>
+          <a href="https://youtube.com/@frameodyssey23?si=n6eIZ7JOELSTPQYe" target="_blank" rel="noopener" class="btn btn--social"><img src="assets/youtube.png" class="icon-wa" alt="YouTube"> YouTube</a>
+          <a href="https://www.tiktok.com/@frameodyssey23" target="_blank" rel="noopener" class="btn btn--social"><img src="assets/tiktok.png" class="icon-wa" alt="TikTok"> TikTok</a>
+          <a href="https://www.facebook.com/FrameOdyssey" target="_blank" rel="noopener" class="btn btn--social"><img src="assets/facebook.png" class="icon-wa" alt="Facebook"> Facebook</a>
+        </div>
+        <small class="muted">Te responderemos lo antes posible.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO ASIGNACIÓN JS -->
+  <section id="demo" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">Demo JavaScript (Asignación)</h2>
+
+      <div class="grid grid--2">
+        <article class="card">
+          <h3>Variables &amp; Tipos</h3>
+          <p>Imprime en pantalla (y consola) variables de tipos: number, string, boolean, null, symbol, undefined.</p>
+          <button id="btnTipos" class="btn btn--sm">Mostrar tipos</button>
+          <div id="tiposSalida" class="codebox"></div>
+        </article>
+
+        <article class="card">
+          <h3>Objeto &amp; Arreglo</h3>
+          <p>Agregar / eliminar valores y mostrar cambios en consola.</p>
+          <div class="stack">
+            <button id="btnObj" class="btn btn--sm">Probar Objeto</button>
+            <button id="btnArr" class="btn btn--sm">Probar Arreglo</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Función con 2 valores</h3>
+          <label>Valor A <input type="text" id="inA" placeholder="Ej: 5"></label>
+          <label>Valor B <input type="text" id="inB" placeholder="Ej: 3"></label>
+          <button id="btnCalcular" class="btn btn--sm">Calcular A + B</button>
+          <div id="calcSalida" class="codebox"></div>
+        </article>
+
+        <article class="card">
+          <h3>IF: multiplica o suma</h3>
+          <p>Si A &gt; B ⇒ multiplica; si no ⇒ suma.</p>
+          <label>A <input type="number" id="ifA" value="2"></label>
+          <label>B <input type="number" id="ifB" value="5"></label>
+          <button id="btnIf" class="btn btn--sm">Evaluar</button>
+          <div id="ifSalida" class="codebox"></div>
+        </article>
+
+        <article class="card">
+          <h3>Switch</h3>
+          <p>Selecciona una opción para ver el resultado en consola.</p>
+          <select id="selSwitch">
+            <option value="cpu">CPU</option>
+            <option value="gpu">GPU</option>
+            <option value="ram">RAM</option>
+          </select>
+          <button id="btnSwitch" class="btn btn--sm">Ejecutar switch</button>
+        </article>
+
+        <article class="card">
+          <h3>Bucles &amp; 3D Array</h3>
+          <div class="stack">
+            <button id="btnWhile" class="btn btn--sm">While 1..20 (de 2 en 2)</button>
+            <button id="btn3D" class="btn btn--sm">Arreglo 3D con for</button>
+            <button id="btnToggleClase" class="btn btn--sm">Cambiar estilo (clases)</button>
+          </div>
+          <small>Revisa la consola para ver las salidas.</small>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <h2 class="section__title">Contacto</h2>
+      <form class="contact" id="contactForm" action="#" method="POST">
+        <div class="grid grid--2">
+          <label>Nombre <input name="nombre" type="text" placeholder="Tu nombre" required></label>
+          <label>Email <input name="email" type="email" placeholder="tu@email.com" required></label>
+        </div>
+        <label>Mensaje <textarea name="mensaje" rows="4" placeholder="Cuéntame sobre tu equipo o proyecto"></textarea></label>
+        <button type="submit" class="btn">Enviar</button>
+        <p class="contact__note">Responderemos en menos de 24h.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__wrap">
+      <span>© <span id="year"></span> Frame Odyssey</span>
+      <div class="footer__socials">
+        <a href="https://www.instagram.com/frameodysseyofficial" target="_blank" rel="noopener"><img src="assets/instagram.png" alt="Instagram" class="icon-wa"></a>
+        <a href="https://youtube.com/@frameodyssey23?si=n6eIZ7JOELSTPQYe" target="_blank" rel="noopener"><img src="assets/youtube.png" alt="YouTube" class="icon-wa"></a>
+        <a href="https://www.tiktok.com/@frameodyssey23" target="_blank" rel="noopener"><img src="assets/tiktok.png" alt="TikTok" class="icon-wa"></a>
+        <a href="https://www.facebook.com/FrameOdyssey" target="_blank" rel="noopener"><img src="assets/facebook.png" alt="Facebook" class="icon-wa"></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Contacto de Productos -->
+  <div id="contactModal" class="modal hidden" aria-hidden="true" role="dialog" aria-labelledby="contactTitle">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__content" role="document">
+      <button class="modal__close" id="modalClose" aria-label="Cerrar">×</button>
+      <h3 id="contactTitle">Contactar por: <span id="modalProductName"></span></h3>
+      <div class="contact-links">
+        <a id="linkWhatsapp" target="_blank" rel="noopener" class="btn btn--wa"><img src="assets/whatsapp.png" class="icon-wa" alt="WhatsApp"> <span class="wa-text">WhatsApp</span></a>
+        <a id="linkInstagram" target="_blank" rel="noopener" class="btn btn--social">Instagram</a>
+        <a id="linkEmail" target="_blank" rel="noopener" class="btn btn--outline">Email</a>
+        <a id="linkPhone" class="btn btn--ghost">Teléfono</a>
+      </div>
+      <small class="muted">Tip: puedes cerrar con “Esc” o clic fuera del cuadro.</small>
+    </div>
+  </div>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/18293603000?text=Hola,%20vengo%20de%20tu%20web" class="wa-fab" aria-label="WhatsApp Frame Odyssey"><img src="assets/whatsapp.png" class="icon-wa" alt=""> <span class="wa-label">WhatsApp</span></a>
+
+  <script src="app.js"></script>
+</body>
+</html>
